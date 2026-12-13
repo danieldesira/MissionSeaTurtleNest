@@ -38,6 +38,7 @@
 - Gameplay:
   - Vertically center game canvas
   - Desktop notification when user switches tab, closes or minimises
+  - Basic gamepad support: Up, Right, Left, Down buttons (tested on cheap Playstation-compatible gamepad)
 - PWA:
   - Fix offline resource caching
 

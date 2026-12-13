@@ -27,6 +27,7 @@ import { GameLossReason } from "../events/types";
 import { showErrorNotice } from "../ui/waitingNotice";
 import { levelStartSnapshot } from "../inMemoryStores/LevelStartSnapshot";
 import { showResetCurrentGameDialog } from "../ui/resetCurrentGameDialog";
+import { checkIfGamePadButtonPressed } from "../utils/controls";
 
 type GameOptions = {
   canvas: HTMLCanvasElement;
@@ -231,6 +232,8 @@ class Game {
         );
         resizeCanvas(canvas, this._level!.bgImg ?? new Image());
       }
+
+      checkIfGamePadButtonPressed();
 
       const gameRunning = await this.checkTurtleAndGameProgress();
       const context = canvas.getContext("2d") as CanvasRenderingContext2D;
