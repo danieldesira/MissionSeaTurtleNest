@@ -37,23 +37,25 @@ export const setupKeyboardControls = () => {
   };
 };
 
-export const checkIfGamePadButtonPressed = () => {
-  const buttonIndices = {
-    up: 12,
-    down: 13,
-    left: 14,
-    right: 15,
-  };
+const gamepadButtonIndices = {
+  up: 12,
+  down: 13,
+  left: 14,
+  right: 15,
+  cross: 0,
+  options: 9,
+};
 
+export const checkIfGamePadButtonPressed = () => {
   for (const gamepad of navigator.getGamepads()) {
     if (gamepad) {
-      if (gamepad.buttons[buttonIndices.up].pressed) {
+      if (gamepad.buttons[gamepadButtonIndices.up].pressed) {
         game.turtle.moveUp();
-      } else if (gamepad.buttons[buttonIndices.left].pressed) {
+      } else if (gamepad.buttons[gamepadButtonIndices.left].pressed) {
         game.turtle.moveLeft();
-      } else if (gamepad.buttons[buttonIndices.down].pressed) {
+      } else if (gamepad.buttons[gamepadButtonIndices.down].pressed) {
         game.turtle.moveDown();
-      } else if (gamepad.buttons[buttonIndices.right].pressed) {
+      } else if (gamepad.buttons[gamepadButtonIndices.right].pressed) {
         game.turtle.moveRight();
       }
     }
