@@ -127,7 +127,7 @@ export const updateGauge = (
   gauge.currentValue = value;
 };
 
-const showGamePausedDialog = () => {
+export const showGamePausedDialog = () => {
   const gamePausedDialog = $id("gamePausedDialog") as PrettyDialog;
   gamePausedDialog.open();
 };
@@ -181,7 +181,7 @@ export const setupBackToMenuBtn = () => {
   backBtn.on("click", async () => await handleBackToMainMenu());
 };
 
-const handleBackToMainMenu = async () => {
+export const handleBackToMainMenu = async () => {
   if (isAuthenticated()) {
     game.exit();
     toggleMode("menu");

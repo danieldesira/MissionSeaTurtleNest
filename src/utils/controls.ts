@@ -1,4 +1,5 @@
 import { game } from "../singletons/Game";
+import { handleBackToMainMenu, showGamePausedDialog } from "../ui/gameplay";
 
 export const setupKeyboardControls = () => {
   const controls: Record<
@@ -57,6 +58,10 @@ export const checkIfGamePadButtonPressed = () => {
         game.turtle.moveDown();
       } else if (gamepad.buttons[gamepadButtonIndices.right].pressed) {
         game.turtle.moveRight();
+      } else if (gamepad.buttons[gamepadButtonIndices.cross].pressed) {
+        showGamePausedDialog();
+      } else if (gamepad.buttons[gamepadButtonIndices.options].pressed) {
+        handleBackToMainMenu();
       }
     }
   }

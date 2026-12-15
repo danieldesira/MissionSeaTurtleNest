@@ -28,7 +28,17 @@ export const resizeCanvas = (
  * @author Daniel Desira
  */
 export const vibrate = () => {
+  const duration = 300;
   if (navigator.vibrate) {
-    navigator.vibrate(300);
+    navigator.vibrate(duration);
+  }
+  for (const gamepad of navigator.getGamepads()) {
+    if (gamepad?.vibrationActuator?.playEffect) {
+      gamepad?.vibrationActuator?.playEffect("dual-rumble", {
+        duration: duration,
+        strongMagnitude: 1.0,
+        weakMagnitude: 1.0,
+      });
+    }
   }
 };

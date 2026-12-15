@@ -38,7 +38,11 @@
 - Gameplay:
   - Vertically center game canvas
   - Desktop notification when user switches tab, closes or minimises
-  - Basic gamepad support: Up, Right, Left, Down buttons (tested on cheap Playstation-compatible gamepad)
+  - Gamepad support (tested on cheap Playstation-compatible gamepad - Brand Mueller):
+   * Up, Right, Left, Down buttons
+   * Options for back to menu
+   * Cross for pause
+   * Vibrations on Chromium-based browsers
 - PWA:
   - Fix offline resource caching
 
