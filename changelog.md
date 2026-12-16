@@ -14,7 +14,7 @@
   - Simplify `mergeHtml` Vite plugin and add build date to generated HTML
   - Uninstall `prettier`
   - Add `npm run preview` to preview production env in development
-  - Update Tailwind CSS to 4.3.3 and Vite to 8.1.5
+  - Update Tailwind CSS to 4.3.5 and Vite to 8.4.4
   - Delete notifications service worker
   - Use `friendlyName` from `package.json` in codebase
   - Resize images and use AVIF format for much smaller footprint
@@ -39,10 +39,10 @@
   - Vertically center game canvas
   - Desktop notification when user switches tab, closes or minimises
   - Gamepad support (tested on cheap Playstation-compatible gamepad - Brand Mueller):
-   * Up, Right, Left, Down buttons
-   * Options for back to menu
-   * Cross for pause
-   * Vibrations on Chromium-based browsers
+    1. Up, Right, Left, Down buttons
+    2. Options for back to menu
+    3. Cross for pause
+    4. Vibrations on Chromium-based browsers
 - PWA:
   - Fix offline resource caching
 
