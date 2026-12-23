@@ -1,4 +1,4 @@
-# 0.9.0 RC -
+# 0.9.0 RC (Christmas Edition) - 23/12/2026 22:30 UTC+1
 
 - Internal:
   - Adjust logic for Prey Escape AI
@@ -43,6 +43,7 @@
     2. Options for back to menu
     3. Cross for pause
     4. Vibrations on Chromium-based browsers
+  - New designs for some characters (main turtle, sardines, shrimps and crabs) 
 - PWA:
   - Fix offline resource caching
 
